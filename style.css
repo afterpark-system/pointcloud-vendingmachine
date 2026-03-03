@@ -1,0 +1,62 @@
+@charset "UTF-8";
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #000000;
+  overflow: hidden;
+  width: 100%;
+  height: 100%;
+}
+
+#news-container {
+  position: absolute;
+  top: 35%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  z-index: 10;
+}
+#news-container #news-text {
+  color: #fff;
+  font-family: "Noto Serif TC", serif;
+  font-size: clamp(1.1rem, 4vw, 2.2rem);
+  line-height: 1.6;
+  letter-spacing: 0.15rem;
+  white-space: pre;
+  text-align: center;
+  position: relative;
+  padding: 0 2.5em;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 2em;
+}
+#news-container #news-text::before {
+  content: "〔";
+  position: absolute;
+  left: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2em;
+  font-weight: normal;
+}
+#news-container #news-text::after {
+  content: "〕";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 1.2em;
+  font-weight: normal;
+}
+#news-container #news-text.final {
+  font-weight: bold;
+  text-shadow: 0 0 20px rgba(255, 255, 255, 0.8);
+}
+
+canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
